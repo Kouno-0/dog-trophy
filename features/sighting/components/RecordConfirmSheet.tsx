@@ -23,7 +23,7 @@ interface Props {
 
 export function RecordConfirmSheet({ breed, visible, onClose, onRecorded }: Props) {
   const [locationEnabled, setLocationEnabled] = useState(false);
-  const { record, isRecording, error } = useRecordSighting();
+  const { record, isRecording, error, newTrophies, clearNewTrophies } = useRecordSighting();
   const { location, isLoading: locationLoading, requestLocation, clearLocation } = useLocation();
 
   const handleLocationToggle = async (value: boolean) => {
@@ -48,6 +48,7 @@ export function RecordConfirmSheet({ breed, visible, onClose, onRecorded }: Prop
   const handleClose = () => {
     setLocationEnabled(false);
     clearLocation();
+    clearNewTrophies();
     onClose();
   };
 
