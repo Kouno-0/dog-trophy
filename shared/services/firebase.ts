@@ -3,14 +3,14 @@ import { initializeAuth, getReactNativePersistence } from 'firebase/auth';
 import { getFirestore } from 'firebase/firestore';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
-// TODO: Firebase Console でプロジェクト作成後、ここに設定を入れる
 const firebaseConfig = {
-  apiKey: 'YOUR_API_KEY',
-  authDomain: 'YOUR_PROJECT.firebaseapp.com',
-  projectId: 'YOUR_PROJECT_ID',
-  storageBucket: 'YOUR_PROJECT.appspot.com',
-  messagingSenderId: 'YOUR_SENDER_ID',
-  appId: 'YOUR_APP_ID',
+  apiKey: 'AIzaSyCAjOh1xUMSTOCbcx1JMHu8miMl1Qbngf0',
+  authDomain: 'dog-trophy.firebaseapp.com',
+  projectId: 'dog-trophy',
+  storageBucket: 'dog-trophy.firebasestorage.app',
+  messagingSenderId: '300451403452',
+  appId: '1:300451403452:web:19ae7ce207a78ba49be2b9',
+  measurementId: 'G-BE0SEJFJVE',
 };
 
 const app = initializeApp(firebaseConfig);
